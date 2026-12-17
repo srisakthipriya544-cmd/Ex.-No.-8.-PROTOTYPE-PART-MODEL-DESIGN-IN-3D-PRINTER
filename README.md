@@ -16,7 +16,8 @@
 
 ### Step 2:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option as shown in below figure.
 
-https://github.com/srisakthipriya544-cmd/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM.git
+<img width="812" height="302" alt="image" src="https://github.com/user-attachments/assets/8b4019b1-33ca-4c2c-8486-c1e00d59abaa" />
+
 ### Step 3:- select the Pan option and select the extruder (left of right) for printing the design and then after select the Repair option for auto correction of design of software parameter as shown in below figure.
 <img width="498" height="518" alt="image" src="https://github.com/user-attachments/assets/2c9ce713-edc0-4295-b2d3-9b295587db51" />
 
