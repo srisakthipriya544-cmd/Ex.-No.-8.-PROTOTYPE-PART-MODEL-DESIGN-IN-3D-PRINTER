@@ -24,15 +24,14 @@
 
 ### Step 4.:- select the Move option for design print position in build tack plate and then after select the Rotate option for rotate the design easily printed and used low print material as shown in below figure.
 
+<img width="841" height="642" alt="image" src="https://github.com/user-attachments/assets/c63278c7-d963-4f72-835c-d7651b6ae77b" />
 
-<img width="645" height="490" alt="image" src="https://github.com/user-attachments/assets/5cc415f2-a651-4c4b-87c0-5120a2b23597" />
+
 
 
 ### Step 5.:- select the Scale option for design scale according to build plate area and then after click the start option and select printing option standard as shown in below figure.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/98458892-2f68-4de0-bec7-24959ec598fa)
-
-
+<img width="666" height="575" alt="image" src="https://github.com/user-attachments/assets/7c0a7891-2677-4326-bfb5-6c184f073061" />
 
 ## Output:
 
